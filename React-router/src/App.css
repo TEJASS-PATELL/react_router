@@ -1,0 +1,223 @@
+/* General styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background-color: #080606; /* Dark background for navbar */
+    color: white;
+}
+
+header.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header.navbar nav {
+    flex-grow: 1;
+    text-align: center;
+}
+
+header.navbar .nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+header.navbar .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: color 0.3s ease;
+}
+
+header.navbar .nav-links a:hover {
+    color: #c3ff00; /* Highlight color on hover */
+}
+
+header.navbar .cta {
+    margin-left: 20px;
+}
+
+header.navbar .cta .button {
+    text-decoration: none;
+    color: white;
+    background-color: #007BFF; /* Blue button */
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+header.navbar .cta .button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    header.navbar {
+        flex-wrap: wrap;
+    }
+
+    header.navbar nav {
+        flex-grow: 0;
+        width: 100%;
+    }
+
+    header.navbar .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header.navbar .cta {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+}
+
+
+.footer {
+    background-color: #161212;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 10px;
+    min-width: 250px;
+}
+
+.footer-section h3 {
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.footer-section p, .footer-section ul {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin: 5px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff;
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 14px;
+}
+
+.button {
+    text-decoration: none;
+    cursor: pointer;
+    color: white;
+    border: 0;
+    background-color: #007BFF; /* Blue button */
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.buttonn {
+    text-decoration: none;
+    cursor: pointer;
+    border: 0;
+    color: white;
+    background-color: #ff002f; 
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-left: 10px;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.movie-list {
+    display: grid;
+    grid-template-columns: repeat(5, 22.5%); /* 4 columns */
+    gap: 15px; /* space between the cards */
+    list-style: none;
+    padding: 0;
+    max-width: 1200px;
+    width: 100%;
+  }
+
+  .loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full viewport height */
+  }
+  
+  .loading img {
+    animation: rotate 2s linear infinite;
+  }
+  
+  @keyframes rotate {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  
+  /* Wrapper for the NavLink */
+.navv {
+    text-decoration: none; /* Remove underline */
+  }
+  
+  /* Style for the button */
+  .watch {
+    background: rgb(255, 102, 0); /* Orange gradient */
+    border: none;
+    border-radius: 10px; /* Rounded corners */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Smooth transition */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+  }

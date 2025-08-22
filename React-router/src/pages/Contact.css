@@ -1,0 +1,161 @@
+/* Contact.css */
+.contact {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .contact-header {
+    background-image: url('images/a.jpg/contact-header.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    width: 100%;
+  }
+  
+  .contact-header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+  }
+  
+  .contact-header p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+  
+  .contact-content {
+    width: 80%;
+    max-width: 1200px;
+    margin: 40px 0;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5);
+  }
+  
+  .contact-info {
+    margin-bottom: 40px;
+  }
+  
+  .contact-info h2 {
+    font-size: 2rem;
+    color: #ff1500;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .contact-info p, .contact-info ul {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+  
+  .contact-info ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .contact-info li {
+    margin-bottom: 10px;
+  }
+  
+  .contact-form h2 {
+    font-size: 2rem;
+    color: #ff1100;
+    border-bottom: 2px solid #ff6f61;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label {
+    display: block;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+  }
+  
+  .form-group input, .form-group textarea {
+    width: 98%;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    background-color: #2c2c2c;
+    color: white;
+  }
+  
+  .form-group textarea {
+    height: 150px;
+    width: 98%;
+  }
+  
+  .submit-btn {
+    background-color: #ff1500;
+    color: white;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+  }
+  
+  .submit-btn:hover {
+    background-color: #ffd6d2;
+    color: black;
+    transition: 0.5s ease-in-out;
+  }
+  
+  .contact-footer {
+    width: 100%;
+    background-color: #12121250;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+  }
+  
+  .contact-footer p {
+    margin: 0;
+    font-size: 1rem;
+  }
+  
+  /* Media Queries for Mobile */
+  @media (max-width: 768px) {
+    .contact-header h1 {
+      font-size: 2.5rem;
+    }
+  
+    .contact-header p {
+      font-size: 1rem;
+    }
+  
+    .contact-content {
+      width: 90%;
+    }
+  
+    .contact-info h2, .contact-form h2 {
+      font-size: 1.5rem;
+    }
+  
+    .form-group input, .form-group textarea {
+      font-size: 1rem;
+    }
+  
+    .submit-btn {
+      font-size: 1rem;
+    }
+  }
+  

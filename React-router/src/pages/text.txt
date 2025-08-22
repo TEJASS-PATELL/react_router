@@ -1,0 +1,19 @@
+//*  1.useNavigate() hook ek navigate function deta hai jo kisi bhi route pe programmatically jaane ke kaam aata hai.
+Example: navigate("/about"); ka matlab hai "About" page pe redirect karo or navigate(-1) ka matlab hai previous page par jana.
+
+//? 2.The useNavigation() hook is part of React Router v6 (or higher), and it provides access to the current navigation state. It helps to track whether a navigation action is in progress or if the navigation is idle. This can be useful when you want to display loading indicators or other UI elements while the navigation is happening.
+
+useNavigation: This hook provides the navigation state of the current navigation process.
+The navigation.state can have the following values:
+'idle': No navigation is in progress.
+'loading': A navigation is currently in progress.
+'submitting': A form submission is in progress.
+In the example above, if the state is 'loading', a loading message will be displayed while the user is navigating to the /about page.
+
+//! 3.The useParams() hook is a part of React Router, which is commonly used in React applications for handling routing. This hook allows you to access dynamic parameters in the URL, such as a route parameter like :id or :username.
+
+The route /user/:id defines a dynamic parameter id.
+The useParams hook is used inside the User component to access the value of id from the URL.
+If the URL is /user/123, the output will be User ID: 123.
+
+//todo- 4.The useRouteError() hook is used in React Router (specifically for React Router v6.4 and later) to handle errors that occur during navigation. It is often used to display a custom error message or redirect the user when something goes wrong during route rendering, such as when a route is not found or an error is thrown within a route component.
